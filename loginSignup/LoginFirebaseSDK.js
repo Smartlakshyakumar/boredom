@@ -35,12 +35,14 @@
     const Password = document.getElementById("passwordFromUser");
     // ----------------------- References ------------------------------- //
 
+    function signUpFunction() {
+        alert("Hello, this works");
+        document.body.style.backgroundColor("red");
+    }
+
+
     function RegisterUser(){
     const dbRef = ref(db);
-
-    get(child(dbRef, "UserList"));
-// I will code later
-
     }
 
 
