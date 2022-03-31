@@ -1,8 +1,6 @@
 
 
-function hi() {
-
+function signupFunction() {
     alert("hi");
-
 }
 
