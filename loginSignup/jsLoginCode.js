@@ -1,0 +1,8 @@
+
+
+function hi() {
+
+    alert("hi");
+
+}
+
