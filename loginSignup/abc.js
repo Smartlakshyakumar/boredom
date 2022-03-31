@@ -1,7 +1,9 @@
+
     console.log("Loading firebase");
     // Import the functions you need from the SDKs you need
-    import { initializeApp } from 'firebase/app';
-    import { getDatabase } from "firebase/database";
+
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.6.10/firebase-app.js";
+    import { getDatabase } from "https://www.gstatic.com/firebasejs/9.6.10/firebase-database.js";
     // TODO: Add SDKs for Firebase products that you want to use
     // https://firebase.google.com/docs/web/setup#available-libraries
 
@@ -22,6 +24,27 @@
     const app = initializeApp(firebaseConfig);
     const database = getDatabase(app);
     console.log("Loaded firebase");
+    alert("Done loading Firebase SDK");
+
+    // ----------------------- References --------------------------------//
+    const name = document.getElementById("FnameFromUser");
+    const email = document.getElementById("emailFromUser");
+    const age = document.getElementById("ageFromUser");
+    const gender = document.getElementById("passwordFromUser");
+    const password = document.getElementById("passwordFromUser");
+    // ---------------------- References ---------------------------------//
+
+    function signupFunction() {
+        alert("Data\n"  + "Username : " + name + "\n"
+                        + "Email : " + email + "\n"
+                        + "Age : " + age + "\n"
+                        + "Gender : " + gender + "\n"
+                        + "Password : " + password + "\n"
+             + "That is all ur info");
+
+    }
+
+    document.getElementById("signupButton").addEventListener("click", signupFunction);
 
 
 
